@@ -201,6 +201,26 @@ The country list is not hand-maintained: `tools/build_index.py` reads the system
 `iso-codes` package, so the set of jurisdictions is authoritative and the
 regeneration is reproducible.
 
+## Dependencies per platform
+
+| | Use | Run a copy | The registry gate and tests |
+|---|---|---|---|
+| **Linux** | any current browser | Python 3 (`python3 -m http.server`) | Python 3 and Node 20+ (`tools/validate.py` runs `js/engines.js` under `node`; `node --test tools/sheet.test.mjs`); `iso-codes` for `tools/build_index.py` |
+| **macOS** | any current browser | Python 3 | Python 3, Node 20+; `tools/build_index.py` reads `/usr/share/iso-codes`, so regenerate the index on Linux |
+| **Windows** | any current browser | Python 3 | Python 3, Node 20+; the index as on the Mac |
+
+```
+# Fedora (on an Atomic desktop, inside a toolbox)
+sudo dnf install python3 nodejs iso-codes
+# Debian 13+ / Ubuntu
+sudo apt install python3 nodejs iso-codes
+# macOS, Homebrew
+brew install python node
+# Windows
+winget install --id Python.Python.3.13
+winget install --id OpenJS.NodeJS.LTS
+```
+
 ## Running it
 
 Any static server; there is no build step.
