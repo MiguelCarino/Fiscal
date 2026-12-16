@@ -77,6 +77,7 @@ const I18N = {
     },
 
     es: {
+        'JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.': 'JavaScript: cada script que ejecuta esta página es software libre, listado con su licencia y su código fuente para GNU LibreJS.',
         // Navbar Export menu, the fleet privacy line and the empty state's example chip
         "Runs in your browser. Nothing you add here is uploaded.": "Funciona en tu navegador. Nada de lo que añades aquí se sube.",
         "Try:": "Prueba:",
@@ -359,6 +360,7 @@ const I18N = {
     },
 
     'pt-BR': {
+        'JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.': 'JavaScript: cada script que esta página executa é software livre, listado com sua licença e seu código-fonte para o GNU LibreJS.',
         // Navbar Export menu, the fleet privacy line and the empty state's example chip
         "Runs in your browser. Nothing you add here is uploaded.": "Roda no seu navegador. Nada do que você adiciona aqui é enviado.",
         "Try:": "Experimente:",
@@ -642,6 +644,7 @@ const I18N = {
     },
 
     ja: {
+        'JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.': 'JavaScript：このページが実行するスクリプトはすべて自由ソフトウェアです。GNU LibreJS 向けに、それぞれのライセンスとソースを掲載しています。',
         // Navbar Export menu, the fleet privacy line and the empty state's example chip
         "Runs in your browser. Nothing you add here is uploaded.": "ブラウザ内で動作します。ここに追加したものはアップロードされません。",
         "Try:": "例:",
@@ -926,6 +929,7 @@ const I18N = {
     },
 
     ru: {
+        'JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.': 'JavaScript: все скрипты этой страницы — свободные программы; их лицензии и исходный код перечислены для GNU LibreJS.',
         // Navbar Export menu, the fleet privacy line and the empty state's example chip
         "Runs in your browser. Nothing you add here is uploaded.": "Работает в вашем браузере. Ничего из добавленного сюда не загружается.",
         "Try:": "Попробуйте:",
